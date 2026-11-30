@@ -13,7 +13,7 @@ ZBLACK 3D turns a plain-language description (Hindi, Hinglish or English) into a
 
 ## Download
 
-Get **`ZBLACK3D.exe`** from the [Releases](../../releases) page. One file, nothing to install.
+Get **`ZBLACK3D-v0.1.0-windows.zip`** from the [Releases](../../releases) page, extract it, and run `ZBLACK3D.exe`. One file, nothing to install.
 
 ## Quick start
 
