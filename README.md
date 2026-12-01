@@ -1,69 +1,166 @@
+<div align="center">
+
 # ZBL▲CK 3D
 
-**Make 3D models with your own hands.** — Apne haath se 3D model banao.
+### Make 3D models with your own hands — no AI, no internet, no account.
+**Apne haath se 3D model banao.** Shapes se shuru karo, photo-jaisi tasveer aur video banao, aur 3D printer pe chhaap do.
 
-ZBLACK 3D is a fast, offline 3D modelling app for Windows. Pick shapes or ready items, shape them, give them real materials, render photos and videos, check them for 3D printing, and export to Blender, games, AR or a slicer.
+`Windows 10/11` · `Offline` · `1,412 ready items` · `8 languages` · `Free`
 
-## What's inside (v0.5.0)
+[**⬇ Download the latest release**](../../releases/latest)
 
-**Modelling**
-- 16 shapes: box, rounded/chamfered box, sphere, cylinder, cone, donut, capsule, plane, gem, revolved profile, 2D outline → 3D, pipe, text, knot, real screw thread, group
-- **Boolean** union / subtract / intersect (editable — ungroup to change the inside parts), **hole parts** you can drop in and "apply"
-- **Mesh edit**: select points, edges or flat faces; move with soft selection; extrude, inset, delete, merge, weld, flip / fix normals
-- Mirror (X/Y/Z, in place or as a copy), repeat in a row or circle, group / ungroup, **components** (save your own reusable parts)
-- **Multi-select** (Shift+click): move together, align, distribute, equal gaps, stack face-to-face
-- **Parametric**: type `=w*2` in any size box and change `w` in Variables; type `25mm` or `3cm` anywhere
-- **Measure** distance and angle with corner snapping; dimensions stay on the model
+<img src="docs/screenshot.png" alt="ZBLACK 3D editor with a Taj Mahal model from the library" width="900">
 
-**Look & render**
-- Material library (wood, steel, chrome, gold, plastic, rubber, fabric, concrete, brick, marble, glass, frosted glass, car paint, ceramic, neon, gem…), your own photo textures, roughness and normal maps, Box / Cylinder / Sphere / Planar UV
-- Environments: studio, outdoor, indoor, white, night, sunset — with strength and rotation
-- Lights you place (bulb, spot, sun) and saved cameras with presets (product, isometric, top, front, side)
-- **Render ▶** photo-like PNG up to 4K: soft shadows, ambient occlusion, transparent background, crop region, all cameras at once, watermark / logo
-- **Video 🎬** MP4 or GIF: turntable, model spin, fly-in, **camera path** through saved cameras; part animation (spin, bob, pulse) and **timeline keyframes**; Shorts / Reels 1080×1920
+</div>
 
-**3D printing**
-- One-click check with a **0–100 printability score**: watertight, open / non-manifold edges, overhangs, thin walls, volume
-- Auto repair (weld, fill holes, fix normals), auto orientation, place on bed, "Make Printable"
-- Export **STL and 3MF in millimetres** (opens directly in Cura, PrusaSlicer, Bambu Studio), one STL per part
+---
 
-**Library — 1,412 ready items**: shapes, line art, letters, solids, knots, springs, pottery, chess, furniture, buildings, vehicles, nature, machine parts, sci-fi, household, **Geometry Class 6–12** (live volume / surface-area formulas), **simple machines**, **Indian monuments** (Taj Mahal, Qutub Minar, India Gate, Charminar, Gateway of India, Lotus Temple, Sanchi Stupa, Konark wheel, Ashoka Chakra, Hawa Mahal), **school projects**, **joints & connectors**, **threads M3–M20**. Search, favourites and recent items.
+## What can you make with it?
 
-**Files**: import OBJ / STL / GLB / GLTF (auto-scale, centre, ground); export GLB, STL, 3MF, OBJ, USDZ (AR), scene.json, parts list (CSV) and step-by-step **assembly instructions**.
+| | |
+|---|---|
+| 🪑 **Products & furniture** | chairs, tables, shelves, lamps, phone stands — with real wood, metal and glass |
+| 🏛 **Buildings & monuments** | houses, towers, bridges, and Indian monuments like the Taj Mahal and Qutub Minar |
+| ⚙️ **Machine parts** | gears, bolts with real threads, bearings, brackets, snap-fits, hinges |
+| 🖨 **3D-print projects** | keychains, name plates, pen stands, rangoli stamps — checked and exported in millimetres |
+| 🎬 **Videos & Shorts** | turntable spins, fly-throughs and animated parts as MP4 or GIF, up to 1080×1920 |
+| 🎓 **School work** | every solid from Class 6–12 with live volume and surface-area formulas, simple machines |
+| 🚀 **Sci-fi & fun** | drones, rockets, robots, spaceships, arc reactors |
 
-**Easy to learn**: first-launch tutorial, guided projects (pen stand, name plate), an in-app **Book in 8 languages** (English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી), Classroom mode, Teacher / Student mode.
+<div align="center"><img src="docs/render.png" alt="A brass diya rendered with soft shadows" width="640"><br><sub>Made and rendered inside ZBLACK 3D.</sub></div>
 
-**Comfort**: layers, isolate, ghost mode, exploded view, history list, custom keyboard shortcuts, performance mode, auto-save with recovery, update checker.
+---
 
-## Download
+## Features
 
-From the [Releases](../../releases) page:
+### 🧱 Build
+- **16 shapes** — box, rounded / chamfered box, sphere, cylinder, cone, donut, capsule, plane, gem, revolved profile (vases, bottles, wheels), 2D outline → 3D (gears, letters, logos), pipe / wire, text, knot, real screw thread, group.
+- **Library of 1,412 ready items** in 2D and 3D, with live previews, search, favourites and recent items.
+- **Line tool** — click points on the floor and turn them into a pipe, walls, a floor slab, a wire, a smooth curve, or copies of any part along the line.
+- **Repeat** a part in a row, a circle, a 3D grid, or along any path / curve.
+- **Components** — save your own parts and reuse them from the Library.
+- **Code mode** — write a model as code (`box({w: .5}).at(0, 1, 0).mat('Steel')`, loops, maths).
 
-- **`ZBLACK3D-Setup-v0.5.0.zip`** → run the setup: installs for your user (no admin), adds Start menu + Desktop shortcuts, uninstall from Settings → Apps.
-- or **`ZBLACK3D-v0.5.0-windows.zip`** → portable, just run `ZBLACK3D.exe`.
+### ✂️ Shape
+- **Boolean** — join, cut and keep-common between any parts; stays editable (ungroup to change the pieces).
+- **Hole parts** — drop red "ched" parts into a solid and cut them all in one click.
+- **Mesh edit** — select points, edges or flat faces; move them (with soft selection), extrude, inset, delete, merge, weld, flip or fix normals, subdivide.
+- **Sculpt brush** — pull, push, smooth and flatten like clay.
+- **Mirror** on X / Y / Z, in place or as a copy.
 
-Windows may show a SmartScreen warning because the app is not code-signed yet: **More info → Run anyway**.
+### 📐 Precise
+- Move / rotate / scale handles **and** exact numbers for everything.
+- Type **`25mm`, `3cm`** or **`=w*2`** in any box — **parametric variables** update the model when you change them.
+- **Snap** to a 5 cm / 15° grid, or **vertex snap** a part's corner onto another part's corner.
+- **Multi-select** (Shift + click): move together, align, distribute, equal gaps, stack face-to-face.
+- **Measure** distances and angles; the dimensions stay on the model.
+- **Gravity drop** — let parts fall and settle on each other.
 
-Windows 10/11 64-bit, NVIDIA, AMD or Intel graphics. An Android version is planned.
+### 🎨 Look
+- **22 materials** — wood, dark wood, steel, brushed aluminium, chrome, gold, copper, glossy and matte plastic, rubber, fabric, concrete, brick, marble, glass, frosted glass, car paint, ceramic, neon, gem, clay…
+- **Your own photo textures**, roughness and normal maps, with Box / Cylinder / Sphere / Planar projection.
+- **6 environments** — studio, outdoor, indoor, white, night, sunset — with strength and rotation.
+- **Lights** you place and aim: bulb, spot, sun.
+- **Cameras** — presets (product shot, isometric, top, front, side, low hero) and your own saved views.
 
-## Controls
+### 📸 Render & 🎬 Video
+- **Photo render** up to **4K**: soft shadows, ambient occlusion, studio reflections, transparent PNG, crop region, all saved cameras in one go, watermark or logo.
+- **Video** as **MP4 or GIF**: turntable, model spin, fly-in, **camera path** through your saved cameras.
+- **Animate parts** — spin, bob or pulse; or set **keyframes on a timeline**. Preview live with ▶ Play.
+- Sizes for **YouTube, Shorts / Reels (1080×1920)** and square posts; 24 / 30 / 60 fps.
+
+### 🖨 3D printing
+- One click gives a **printability score (0–100)** and highlights open edges, overhangs and thin walls.
+- **Auto repair** (weld, fill holes, fix normals), **auto orientation**, place on the bed, **Make Printable**.
+- Export **STL and 3MF in millimetres** — opens straight in Cura, PrusaSlicer and Bambu Studio. One STL per part if you want.
+
+### 📦 Files
+| Import | Export |
+|---|---|
+| OBJ, STL, GLB, GLTF (auto-scaled, centred, placed on the ground), scene.json | **GLB** (Blender, Unity, Unreal, games, animation) · **STL / 3MF** (printing, mm) · **OBJ** · **USDZ** (AR on phones) · **PNG** renders · **MP4 / GIF** · **CSV** parts list · **HTML** step-by-step assembly instructions · **scene.json** (reopen and keep editing) |
+
+### 🏫 Learn & teach
+- **Tutorial** on first launch, and **guided projects** (pen stand, name plate).
+- **The Book** — a full user guide inside the app, in **English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી**. The main buttons switch language too.
+- **Geometry Class 6–12** pack with live formulas; **Student mode** hides the answers, **Teacher mode** shows them.
+- **Classroom mode** — a simpler screen with bigger buttons.
+- Packs: **simple machines**, **10 Indian monuments**, **school projects**, **joints & connectors**, **threads M3–M20**.
+
+### 🧰 Comfort
+Layers · isolate · ghost mode · exploded view · history list · unlimited undo · custom keyboard shortcuts · performance mode · auto-save with recovery · update checker · works fully offline.
+
+---
+
+## Get started in 2 minutes
+
+1. Download **`ZBLACK3D-Setup-v0.6.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
+   *(Or take `ZBLACK3D-v0.6.0-windows.zip` — portable, no install.)*
+2. If Windows shows SmartScreen: **More info → Run anyway** (the app is not code-signed yet).
+3. ZBLACK 3D opens in its own window and starts the tutorial.
+4. Your work is saved in **`Documents\ZBLACK3D\`**.
+
+## Quick recipes
+
+<details><summary><b>Make something and 3D-print it</b></summary>
+
+Add shapes → shape them → **3D Print** → *Make Printable* → *Export STL (mm)* or *Export 3MF* → open in your slicer.
+</details>
+
+<details><summary><b>A product photo</b></summary>
+
+Pick a material from the **Material library** → **Tools → Cameras → Product shot** → **Render ▶** → Full HD, Good, *Studio white* → Save.
+</details>
+
+<details><summary><b>A YouTube Short</b></summary>
+
+Select a part → *Animation → Ghumao* → **Video 🎬** → *Shorts 1080×1920* → *Camera ghoome* → Render → Save.
+</details>
+
+<details><summary><b>A part with holes</b></summary>
+
+Add a box → **Tools → Hole (ched) part** → place the red cylinder through the box → select the box → *Ched lagao*.
+</details>
+
+<details><summary><b>A design you can resize with one number</b></summary>
+
+**Tools → Variables** → add `w = 0.4` → type `=w`, `=w*2`, `=w/3` in size boxes → change `w` later and everything follows.
+</details>
+
+## Keyboard shortcuts
 
 | Action | Keys |
 |---|---|
-| Select / add to selection | click / Shift+click |
+| Select · add to selection | click · Shift + click |
 | Move · Rotate · Scale | W · E · R |
-| Copy · delete · focus | Ctrl+D · Delete · F |
-| Undo · redo · save | Ctrl+Z · Ctrl+Y · Ctrl+S |
-| Library · Line · Measure · Render · Group · Isolate · Timeline | L · N · M · P · G · I · T (changeable) |
+| Copy · Delete · Focus | Ctrl + D · Delete · F |
+| Undo · Redo · Save | Ctrl + Z · Ctrl + Y · Ctrl + S |
+| Library · Line · Measure · Render | L · N · M · P |
+| Group · Isolate · Timeline · Play | G · I · T · Space |
 | Edit mesh | Tab |
-| Play animation | Space |
 
-Saved work goes to `Documents\ZBLACK3D\`.
+All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
+
+## System requirements
+
+| | Minimum | Better |
+|---|---|---|
+| OS | Windows 10 / 11, 64-bit | |
+| Memory | 8 GB | 16 GB |
+| Graphics | any (Intel / AMD built-in works) | NVIDIA or AMD card for fast 4K renders and videos |
+| Disk | 30 MB | |
+
+## Roadmap
+
+- Android app (touch-first)
+- Code-signed installer (no SmartScreen warning)
+- FBX export
+- Visual drag-and-drop block coding for kids
+- Physics simulation beyond gravity drop
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT). Video files are written with mp4-muxer / webm-muxer (MIT), GIFs with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included with the app).
+Built on [three.js](https://threejs.org) (MIT). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
 
 ## License
 
-© 2026 Himanshu. All rights reserved. Source code will be published once a license is chosen.
+© 2026 Himanshu. All rights reserved. The app is free to download and use. Source code will be published once a license is chosen.
