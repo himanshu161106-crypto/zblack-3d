@@ -2,54 +2,67 @@
 
 **Make 3D models with your own hands.** — Apne haath se 3D model banao.
 
-ZBLACK 3D is a simple, fast 3D modelling app. Pick shapes or ready items, drag them into place, set sizes, colours and materials, render a photo-like picture, and export for Blender, games, animation or 3D printing. No AI — every model is yours. Works offline.
+ZBLACK 3D is a fast, offline 3D modelling app for Windows. Pick shapes or ready items, shape them, give them real materials, render photos and videos, check them for 3D printing, and export to Blender, games, AR or a slicer.
 
-## What's inside (v0.4.0)
+## What's inside (v0.5.0)
 
-- **Library of 1,343 ready items** — 505 in 2D and 838 in 3D, with search and previews: polygons, stars, gears, frames, hearts, arrows, line art (roses, spirals, Lissajous, cycloids), letters and numbers, solids, knots, springs, pottery, chess, furniture, buildings, vehicles, nature, machine parts, sci-fi, household objects and 3D letters.
-- **14 basic shapes** — box, sphere, cylinder, cone, donut, capsule, plane, gem, revolved profile, 2D outline → 3D, pipe, **text**, **knot**, group.
-- **Line tool** — click points on the floor and turn them into a pipe, walls, a floor slab, a thin wire or a smooth curve.
-- **Render ▶** — photo-like pictures with soft shadows, studio reflections and smooth edges, from HD up to 4K, saved as PNG.
-- **Video 🎬** — MP4 movies of your model: camera turntable, model spin, fly-in or still camera; HD, Full HD, square and 1080×1920 for Shorts/Reels; 24/30/60 fps. Every frame gets the same soft light and shadows as photos.
-- **Part animation** — make any part spin, bob or pulse (rotors, gears, glowing cores), with axis and speed; ▶ Play to watch it live.
-- **Tutorial** — a step-by-step guide that starts the first time you open the app.
-- **Book** — the full user guide inside the app in **8 languages**: English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી.
-- Move · Rotate · Scale handles, exact numbers, grid snap, colours and materials (metal, roughness, glass, glow), repeat in a circle or row, ungroup, undo/redo.
-- **Export** — `.glb` (Blender / game engines / animation), `.stl` (3D printing), `.obj`, `scene.json`.
+**Modelling**
+- 16 shapes: box, rounded/chamfered box, sphere, cylinder, cone, donut, capsule, plane, gem, revolved profile, 2D outline → 3D, pipe, text, knot, real screw thread, group
+- **Boolean** union / subtract / intersect (editable — ungroup to change the inside parts), **hole parts** you can drop in and "apply"
+- **Mesh edit**: select points, edges or flat faces; move with soft selection; extrude, inset, delete, merge, weld, flip / fix normals
+- Mirror (X/Y/Z, in place or as a copy), repeat in a row or circle, group / ungroup, **components** (save your own reusable parts)
+- **Multi-select** (Shift+click): move together, align, distribute, equal gaps, stack face-to-face
+- **Parametric**: type `=w*2` in any size box and change `w` in Variables; type `25mm` or `3cm` anywhere
+- **Measure** distance and angle with corner snapping; dimensions stay on the model
+
+**Look & render**
+- Material library (wood, steel, chrome, gold, plastic, rubber, fabric, concrete, brick, marble, glass, frosted glass, car paint, ceramic, neon, gem…), your own photo textures, roughness and normal maps, Box / Cylinder / Sphere / Planar UV
+- Environments: studio, outdoor, indoor, white, night, sunset — with strength and rotation
+- Lights you place (bulb, spot, sun) and saved cameras with presets (product, isometric, top, front, side)
+- **Render ▶** photo-like PNG up to 4K: soft shadows, ambient occlusion, transparent background, crop region, all cameras at once, watermark / logo
+- **Video 🎬** MP4 or GIF: turntable, model spin, fly-in, **camera path** through saved cameras; part animation (spin, bob, pulse) and **timeline keyframes**; Shorts / Reels 1080×1920
+
+**3D printing**
+- One-click check with a **0–100 printability score**: watertight, open / non-manifold edges, overhangs, thin walls, volume
+- Auto repair (weld, fill holes, fix normals), auto orientation, place on bed, "Make Printable"
+- Export **STL and 3MF in millimetres** (opens directly in Cura, PrusaSlicer, Bambu Studio), one STL per part
+
+**Library — 1,412 ready items**: shapes, line art, letters, solids, knots, springs, pottery, chess, furniture, buildings, vehicles, nature, machine parts, sci-fi, household, **Geometry Class 6–12** (live volume / surface-area formulas), **simple machines**, **Indian monuments** (Taj Mahal, Qutub Minar, India Gate, Charminar, Gateway of India, Lotus Temple, Sanchi Stupa, Konark wheel, Ashoka Chakra, Hawa Mahal), **school projects**, **joints & connectors**, **threads M3–M20**. Search, favourites and recent items.
+
+**Files**: import OBJ / STL / GLB / GLTF (auto-scale, centre, ground); export GLB, STL, 3MF, OBJ, USDZ (AR), scene.json, parts list (CSV) and step-by-step **assembly instructions**.
+
+**Easy to learn**: first-launch tutorial, guided projects (pen stand, name plate), an in-app **Book in 8 languages** (English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી), Classroom mode, Teacher / Student mode.
+
+**Comfort**: layers, isolate, ghost mode, exploded view, history list, custom keyboard shortcuts, performance mode, auto-save with recovery, update checker.
 
 ## Download
 
-From the [Releases](../../releases) page: **`ZBLACK3D-v0.4.0-windows.zip`** → extract → run `ZBLACK3D.exe`. It opens in its own window.
+From the [Releases](../../releases) page:
 
-Windows may show a SmartScreen warning because the app is new and unsigned: **More info → Run anyway**.
+- **`ZBLACK3D-Setup-v0.5.0.zip`** → run the setup: installs for your user (no admin), adds Start menu + Desktop shortcuts, uninstall from Settings → Apps.
+- or **`ZBLACK3D-v0.5.0-windows.zip`** → portable, just run `ZBLACK3D.exe`.
 
-Runs on Windows 10/11 64-bit, with NVIDIA, AMD or Intel graphics. An Android version is planned.
+Windows may show a SmartScreen warning because the app is not code-signed yet: **More info → Run anyway**.
+
+Windows 10/11 64-bit, NVIDIA, AMD or Intel graphics. An Android version is planned.
 
 ## Controls
 
-| Action | Mouse / keys |
+| Action | Keys |
 |---|---|
-| Select a part | click it |
-| Move / Rotate / Scale | W / E / R, then drag a handle |
-| Orbit · pan · zoom | left drag · right drag · scroll |
-| Copy · delete | Ctrl+D · Delete |
+| Select / add to selection | click / Shift+click |
+| Move · Rotate · Scale | W · E · R |
+| Copy · delete · focus | Ctrl+D · Delete · F |
 | Undo · redo · save | Ctrl+Z · Ctrl+Y · Ctrl+S |
-| Focus on part | F |
-| Line tool | Enter = done · Esc = cancel |
+| Library · Line · Measure · Render · Group · Isolate · Timeline | L · N · M · P · G · I · T (changeable) |
+| Edit mesh | Tab |
+| Play animation | Space |
 
-Saved models go to `Documents\ZBLACK3D\`: `.glb`, `.stl`, `.obj`, `scene.json`, a preview image and renders.
-
-## Roadmap
-
-- Vertex/edge editing (true mesh modelling)
-- Boolean cut / join (holes, cut-outs)
-- Textures and a materials library
-- Scene mode: camera, lights and simple animation
-- Android app
+Saved work goes to `Documents\ZBLACK3D\`.
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT License). Video files are written with mp4-muxer and webm-muxer by Vanilagy (MIT License). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included with the app).
+Built on [three.js](https://threejs.org) (MIT). Video files are written with mp4-muxer / webm-muxer (MIT), GIFs with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included with the app).
 
 ## License
 
