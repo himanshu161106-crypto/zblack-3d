@@ -5,7 +5,7 @@
 ### Make 3D models with your own hands — no AI, no internet, no account.
 **Apne haath se 3D model banao.** Shapes se shuru karo, photo-jaisi tasveer aur video banao, aur 3D printer pe chhaap do.
 
-`Windows` · `macOS` · `Linux` · `Offline` · `1,412 ready items` · `8 languages` · `Free`
+`Windows` · `macOS` · `Linux` · `Offline` · `1,600+ ready items` · `14 languages` · `Physics` · `Free`
 
 [**⬇ Download the latest release**](../../releases/latest)
 
@@ -49,7 +49,27 @@
 - **STEP export** (mm) and **STEP / IGES import** (OpenCascade) — exchange parts with Fusion 360, SolidWorks, FreeCAD.
 - **Assembly joints** — hinges and sliders with limits; drive them with a slider or animate them in videos.
 
+### ⚛ Physics lab (new in v0.8)
+- **Real rigid-body physics** (Rapier engine) — parts fall, bounce, slide, stack and collide. Per part: dynamic / static, density in kg/m³, friction, bounce, starting speed.
+- **Fracture** — a part breaks into pieces when something hits it. **Explosions** with the mouse.
+- **Cloth** that drapes over objects, **jelly** soft bodies, and **water** (particle fluid).
+- **Hinge motors** — set rpm and the hinge spins (fans, wheels, windmills); pendulums swing on their own.
+- Grab and pull parts by hand, push them, or throw balls. Gravity presets (Earth, Moon, Mars, Jupiter, zero-G), wind and slow motion. Live kinetic-energy graph.
+- **Bake** the simulation into the timeline and render it as a video — cloth and water included.
+- Ready demos: dominoes, wall smash, cloth, jelly, water tank, pendulum + motor.
+
+<img src="docs/physics.png" alt="Physics lab: a wall shattering" width="440"> <img src="docs/pathtracer.png" alt="Path traced render: glass, gold and a glowing ball" width="440">
+
+### 🧪 Simulation (new in v0.8)
+- **Stress test (FEA)** — voxel finite elements on your model: pick a material (steel, aluminium, titanium, PLA, ABS, PETG, wood, concrete…), where it is held and where the load is. Shows a blue→red stress map, the bend, the max stress and the **safety factor**. A steel cantilever beam matches the textbook answer within ~2 %.
+- **Wind tunnel (CFD)** — 2D Lattice-Boltzmann air flow around the side or top view of your model: speed, pressure and swirl colours, moving smoke, drag coefficient and Reynolds number.
+
+### 🏭 Make — CAM (new in v0.8)
+- **3D-printer slicer** → G-code: walls, infill %, solid top/bottom, PLA / PETG / ABS / TPU presets, print time and grams, layer-by-layer preview.
+- **CNC router (2.5D)** → G-code: height map, step-down, stepover, flat end-mill that never gouges, toolpath preview.
+
 ### ✂️ Shape
+- **Smooth (subdivision)**, and **bend / twist / taper / wiggle** deformers on any part.
 - **Boolean** — join, cut and keep-common between any parts; stays editable (ungroup to change the pieces).
 - **Hole parts** — drop red "ched" parts into a solid and cut them all in one click.
 - **Mesh edit** — select points, edges or flat faces; move them (with soft selection), extrude, inset, delete, merge, weld, flip or fix normals, subdivide.
@@ -65,6 +85,8 @@
 - **Gravity drop** — let parts fall and settle on each other.
 
 ### 🎨 Look
+- **Every colour** — 🎨 palette with HSV picker, hex / RGB, 12 swatch sets (Material, pastel, neon, Indian, earth, skin, metal, wood, stone, car paint, ocean) + all 140 CSS colours, search by name (*kesariya, haldi, navy, gold…*), recent colours and a screen eyedropper. **Gradients** on any part and one-click **colour schemes** for the whole model.
+- **Texture paint** — UV-unwrap a part and paint directly on it with a brush.
 - **22 materials** — wood, dark wood, steel, brushed aluminium, chrome, gold, copper, glossy and matte plastic, rubber, fabric, concrete, brick, marble, glass, frosted glass, car paint, ceramic, neon, gem, clay…
 - **Your own photo textures**, roughness and normal maps, with Box / Cylinder / Sphere / Planar projection.
 - **6 environments** — studio, outdoor, indoor, white, night, sunset — with strength and rotation.
@@ -72,6 +94,7 @@
 - **Cameras** — presets (product shot, isometric, top, front, side, low hero) and your own saved views.
 
 ### 📸 Render & 🎬 Video
+- **Path tracer** (new) — GPU ray tracing with real light bounces, glass refraction, gold/metal reflections, glowing objects, sun shadows, depth of field, **HDRI (.hdr) lighting** and a denoiser.
 - **Photo render** up to **4K**: soft shadows, ambient occlusion, studio reflections, transparent PNG, crop region, all saved cameras in one go, watermark or logo.
 - **Video** as **MP4 or GIF**: turntable, model spin, fly-in, **camera path** through your saved cameras.
 - **Animate parts** — spin, bob or pulse; or set **keyframes on a timeline**. Preview live with ▶ Play.
@@ -89,7 +112,7 @@
 
 ### 🏫 Learn & teach
 - **Tutorial** on first launch, and **guided projects** (pen stand, name plate).
-- **The Book** — a full user guide inside the app, in **English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી**. The main buttons switch language too.
+- **The Book** — a full user guide inside the app (14 chapters), in **14 languages: English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી, ಕನ್ನಡ, മലയാളം, ਪੰਜਾਬੀ, اردو, Español, Français**. The main buttons switch language too.
 - **Geometry Class 6–12** pack with live formulas; **Student mode** hides the answers, **Teacher mode** shows them.
 - **Classroom mode** — a simpler screen with bigger buttons.
 - Packs: **simple machines**, **10 Indian monuments**, **school projects**, **joints & connectors**, **threads M3–M20**.
@@ -101,8 +124,8 @@
 
 ## Get started in 2 minutes
 
-1. Download **`ZBLACK3D-Setup-v0.7.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
-   *(Or take `ZBLACK3D-v0.7.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.7.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser.)*
+1. Download **`ZBLACK3D-Setup-v0.8.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
+   *(Or take `ZBLACK3D-v0.8.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.8.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser.)*
 2. If Windows shows SmartScreen: **More info → Run anyway** (the app is not code-signed yet).
 3. ZBLACK 3D opens in its own window and starts the tutorial.
 4. Your work is saved in **`Documents\ZBLACK3D\`**.
@@ -134,6 +157,21 @@ Add a box → **Tools → Hole (ched) part** → place the red cylinder through 
 **Tools → Variables** → add `w = 0.4` → type `=w`, `=w*2`, `=w/3` in size boxes → change `w` later and everything follows.
 </details>
 
+<details><summary><b>Smash a wall (physics)</b></summary>
+
+**Tools → Physics → Demo: deewar todo** → ▶ Chalao. Or on your own model: select a part → *Physics → Toot jaye (fracture)* → **Tools → Physics lab** → Mouse: 💥 Dhamaka → click. Then *⏺ Video ke liye bake* → **Video 🎬**.
+</details>
+
+<details><summary><b>Will my shelf hold 20 kg?</b></summary>
+
+Model the shelf → **Tools → Simulation → Stress test** → Material: *Wood (pine)* → support: *Baayein side* → load *Poori upar ki satah* → Force `196` N → ▶. Safety factor above 1.5 = OK.
+</details>
+
+<details><summary><b>Print it without Cura</b></summary>
+
+**Tools → Make (CAM) → 3D printer slicer** → set size in mm, PLA, infill 20 % → Slice → check the layers → *G-code save* → copy to the printer's SD card.
+</details>
+
 ## Keyboard shortcuts
 
 | Action | Keys |
@@ -155,20 +193,20 @@ All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
 | OS | Windows 10 / 11 64-bit (also macOS and Linux builds) | |
 | Memory | 8 GB | 16 GB |
 | Graphics | any (Intel / AMD built-in works) | NVIDIA or AMD card for fast 4K renders and videos |
-| Disk | 30 MB | |
+| Disk | 40 MB | |
 
 ## Roadmap
 
 - Android app (touch-first)
 - Code-signed installer (no SmartScreen warning)
 - FBX export
-- Full stress / flow simulation, CNC toolpaths, NURBS surfaces, character rigging
+- 3D flow simulation and non-linear stress (plastic bending, buckling)
+- NURBS surfaces and full character skeletons (today: subdivision + bend/twist deformers)
 - Visual drag-and-drop block coding for kids
-- Physics simulation beyond gravity drop
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
+Built on [three.js](https://threejs.org) (MIT). Physics by [Rapier](https://rapier.rs) (Apache-2.0). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
 
 ## License
 
