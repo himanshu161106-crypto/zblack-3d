@@ -5,7 +5,7 @@
 ### Make 3D models with your own hands — no AI, no internet, no account.
 **Apne haath se 3D model banao.** Shapes se shuru karo, photo-jaisi tasveer aur video banao, aur 3D printer pe chhaap do.
 
-`Windows 10/11` · `Offline` · `1,412 ready items` · `8 languages` · `Free`
+`Windows` · `macOS` · `Linux` · `Offline` · `1,412 ready items` · `8 languages` · `Free`
 
 [**⬇ Download the latest release**](../../releases/latest)
 
@@ -40,6 +40,14 @@
 - **Repeat** a part in a row, a circle, a 3D grid, or along any path / curve.
 - **Components** — save your own parts and reuse them from the Library.
 - **Code mode** — write a model as code (`box({w: .5}).at(0, 1, 0).mat('Steel')`, loops, maths).
+
+### 📏 Engineering CAD
+- **Sketcher** — draw lines, rectangles and circles on a grid; add constraints (horizontal, vertical, length, radius, equal, 90°, fix); then **extrude** or **revolve** into a solid. Inner shapes become holes.
+- **Fillets** — round the top / bottom edges and every corner of a sketch part.
+- **History** — reopen any sketch later, change it, and the part updates.
+- **2D engineering drawings** — front, top and right views with dimensions and a title block on A4; save as **SVG**, **DXF** (AutoCAD) or print to **PDF**.
+- **STEP export** (mm) and **STEP / IGES import** (OpenCascade) — exchange parts with Fusion 360, SolidWorks, FreeCAD.
+- **Assembly joints** — hinges and sliders with limits; drive them with a slider or animate them in videos.
 
 ### ✂️ Shape
 - **Boolean** — join, cut and keep-common between any parts; stays editable (ungroup to change the pieces).
@@ -87,14 +95,14 @@
 - Packs: **simple machines**, **10 Indian monuments**, **school projects**, **joints & connectors**, **threads M3–M20**.
 
 ### 🧰 Comfort
-Layers · isolate · ghost mode · exploded view · history list · unlimited undo · custom keyboard shortcuts · performance mode · auto-save with recovery · update checker · works fully offline.
+**Share** any model as a single HTML file that opens in 3D in any browser · **plugins** (drop `.js` files in `Documents\ZBLACK3D\plugins`) · layers · isolate · ghost mode · exploded view · history list · unlimited undo · custom keyboard shortcuts · performance mode · auto-save with recovery · update checker · works fully offline.
 
 ---
 
 ## Get started in 2 minutes
 
-1. Download **`ZBLACK3D-Setup-v0.6.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
-   *(Or take `ZBLACK3D-v0.6.0-windows.zip` — portable, no install.)*
+1. Download **`ZBLACK3D-Setup-v0.7.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
+   *(Or take `ZBLACK3D-v0.7.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.7.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser.)*
 2. If Windows shows SmartScreen: **More info → Run anyway** (the app is not code-signed yet).
 3. ZBLACK 3D opens in its own window and starts the tutorial.
 4. Your work is saved in **`Documents\ZBLACK3D\`**.
@@ -144,7 +152,7 @@ All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
 
 | | Minimum | Better |
 |---|---|---|
-| OS | Windows 10 / 11, 64-bit | |
+| OS | Windows 10 / 11 64-bit (also macOS and Linux builds) | |
 | Memory | 8 GB | 16 GB |
 | Graphics | any (Intel / AMD built-in works) | NVIDIA or AMD card for fast 4K renders and videos |
 | Disk | 30 MB | |
@@ -154,12 +162,13 @@ All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
 - Android app (touch-first)
 - Code-signed installer (no SmartScreen warning)
 - FBX export
+- Full stress / flow simulation, CNC toolpaths, NURBS surfaces, character rigging
 - Visual drag-and-drop block coding for kids
 - Physics simulation beyond gravity drop
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
+Built on [three.js](https://threejs.org) (MIT). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
 
 ## License
 
