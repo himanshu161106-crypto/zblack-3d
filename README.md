@@ -5,7 +5,7 @@
 ### Make 3D models with your own hands — no AI, no internet, no account.
 **Apne haath se 3D model banao.** Shapes se shuru karo, photo-jaisi tasveer aur video banao, aur 3D printer pe chhaap do.
 
-`Windows` · `macOS` · `Linux` · `Offline` · `1,600+ ready items` · `14 languages` · `Physics` · `Free`
+`Windows` · `Android` · `macOS` · `Linux` · `Offline` · `1,600+ ready items` · `14 languages` · `Physics` · `Free`
 
 [**⬇ Download the latest release**](../../releases/latest)
 
@@ -49,13 +49,27 @@
 - **STEP export** (mm) and **STEP / IGES import** (OpenCascade) — exchange parts with Fusion 360, SolidWorks, FreeCAD.
 - **Assembly joints** — hinges and sliders with limits; drive them with a slider or animate them in videos.
 
+### 📱 Android app (new in v0.9)
+- The full editor on your phone — library, physics, render, video, block coding. Touch to rotate, pinch to zoom.
+- Saves to **Documents/ZBLACK3D** on the phone (no permissions needed). Android 10 or newer.
+
+### 🧩 Block coding for kids (new in v0.9)
+- Drag blocks — shapes, boxes, text, materials, repeat, *gol ghera* (circle), maths, colours, variables — and the model **builds itself live**.
+- Examples: stairs, temple pillars, snowman, rainbow towers. Blocks are saved with the model.
+
+<img src="docs/blocks.png" alt="Block coding: blocks on the left, the model builds itself on the right" width="620"> <img src="docs/android.png" alt="ZBLACK 3D on an Android phone" width="200">
+
+### 🦴 Bones & NURBS (new in v0.9)
+- **Bones** on any part: choose how many, bend each with sliders, or animate (wave, swing, curl, twist). Exported in GLB with the skeleton; *Pose ko pakka karo* bakes the pose into the mesh.
+- **NURBS surfaces** — drag control points (and their weight) for smooth curved panels; optional thickness.
+
 ### ⚛ Physics lab (new in v0.8)
 - **Real rigid-body physics** (Rapier engine) — parts fall, bounce, slide, stack and collide. Per part: dynamic / static, density in kg/m³, friction, bounce, starting speed.
 - **Fracture** — a part breaks into pieces when something hits it. **Explosions** with the mouse.
 - **Cloth** that drapes over objects, **jelly** soft bodies, and **water** (particle fluid).
 - **Hinge motors** — set rpm and the hinge spins (fans, wheels, windmills); pendulums swing on their own.
 - Grab and pull parts by hand, push them, or throw balls. Gravity presets (Earth, Moon, Mars, Jupiter, zero-G), wind and slow motion. Live kinetic-energy graph.
-- **Bake** the simulation into the timeline and render it as a video — cloth and water included.
+- **Bake** the simulation into the timeline and render it as a video — cloth, water and broken pieces included.
 - Ready demos: dominoes, wall smash, cloth, jelly, water tank, pendulum + motor.
 
 <img src="docs/physics.png" alt="Physics lab: a wall shattering" width="440"> <img src="docs/pathtracer.png" alt="Path traced render: glass, gold and a glowing ball" width="440">
@@ -63,6 +77,9 @@
 ### 🧪 Simulation (new in v0.8)
 - **Stress test (FEA)** — voxel finite elements on your model: pick a material (steel, aluminium, titanium, PLA, ABS, PETG, wood, concrete…), where it is held and where the load is. Shows a blue→red stress map, the bend, the max stress and the **safety factor**. A steel cantilever beam matches the textbook answer within ~2 %.
 - **Wind tunnel (CFD)** — 2D Lattice-Boltzmann air flow around the side or top view of your model: speed, pressure and swirl colours, moving smoke, drag coefficient and Reynolds number.
+- **3D wind tunnel** (new) — D3Q19 Lattice-Boltzmann around the whole model, side and top slices, **3D air lines drawn on your model**, 3D drag coefficient.
+- **Heat test** (new) — steady heat flow through the part with air cooling (still air → water cooling): temperature map, hottest/coolest point and watts removed. Great for heat sinks.
+- **Buckling and first yield** (new) in the stress test — exact cross-section stiffness from the real shape; a steel column matches Euler's formula exactly.
 
 ### 🏭 Make — CAM (new in v0.8)
 - **3D-printer slicer** → G-code: walls, infill %, solid top/bottom, PLA / PETG / ABS / TPU presets, print time and grams, layer-by-layer preview.
@@ -106,13 +123,14 @@
 - Export **STL and 3MF in millimetres** — opens straight in Cura, PrusaSlicer and Bambu Studio. One STL per part if you want.
 
 ### 📦 Files
+- **FBX export** (new, binary FBX 7.4) — opens in Unity, Unreal, Blender and Maya.
 | Import | Export |
 |---|---|
 | OBJ, STL, GLB, GLTF (auto-scaled, centred, placed on the ground), scene.json | **GLB** (Blender, Unity, Unreal, games, animation) · **STL / 3MF** (printing, mm) · **OBJ** · **USDZ** (AR on phones) · **PNG** renders · **MP4 / GIF** · **CSV** parts list · **HTML** step-by-step assembly instructions · **scene.json** (reopen and keep editing) |
 
 ### 🏫 Learn & teach
 - **Tutorial** on first launch, and **guided projects** (pen stand, name plate).
-- **The Book** — a full user guide inside the app (14 chapters), in **14 languages: English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી, ಕನ್ನಡ, മലയാളം, ਪੰਜਾਬੀ, اردو, Español, Français**. The main buttons switch language too.
+- **The Book** — a full user guide inside the app (15 chapters), in **14 languages: English, हिन्दी, Hinglish, मराठी, বাংলা, தமிழ், తెలుగు, ગુજરાતી, ಕನ್ನಡ, മലയാളം, ਪੰਜਾਬੀ, اردو, Español, Français**. The main buttons switch language too.
 - **Geometry Class 6–12** pack with live formulas; **Student mode** hides the answers, **Teacher mode** shows them.
 - **Classroom mode** — a simpler screen with bigger buttons.
 - Packs: **simple machines**, **10 Indian monuments**, **school projects**, **joints & connectors**, **threads M3–M20**.
@@ -124,8 +142,8 @@
 
 ## Get started in 2 minutes
 
-1. Download **`ZBLACK3D-Setup-v0.8.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
-   *(Or take `ZBLACK3D-v0.8.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.8.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser.)*
+1. Download **`ZBLACK3D-Setup-v0.9.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
+   *(Or take `ZBLACK3D-v0.9.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.9.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser. Android: install `ZBLACK3D-v0.9.0-android.apk` — allow "install unknown apps" once.)*
 2. If Windows shows SmartScreen: **More info → Run anyway** (the app is not code-signed yet).
 3. ZBLACK 3D opens in its own window and starts the tutorial.
 4. Your work is saved in **`Documents\ZBLACK3D\`**.
@@ -197,16 +215,15 @@ All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
 
 ## Roadmap
 
-- Android app (touch-first)
 - Code-signed installer (no SmartScreen warning)
-- FBX export
-- 3D flow simulation and non-linear stress (plastic bending, buckling)
-- NURBS surfaces and full character skeletons (today: subdivision + bend/twist deformers)
-- Visual drag-and-drop block coding for kids
+- Google Play / iPhone versions
+- Humanoid character rig with ready walk / run cycles
+- Live collaboration and a model / plugin marketplace
+- AR: place your model in the room with the phone camera
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT). Physics by [Rapier](https://rapier.rs) (Apache-2.0). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
+Built on [three.js](https://threejs.org) (MIT). Physics by [Rapier](https://rapier.rs) (Apache-2.0). Block coding by [Blockly](https://github.com/google/blockly) (Apache-2.0). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
 
 ## License
 
