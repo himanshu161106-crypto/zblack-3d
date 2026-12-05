@@ -7,7 +7,9 @@
 
 `Windows` · `Android` · `macOS` · `Linux` · `Offline` · `1,600+ ready items` · `14 languages` · `Physics` · `Free`
 
-[**⬇ Download the latest release**](../../releases/latest)
+[**⬇ Download v0.9.0 (latest)**](../../releases/latest)
+
+**New in v0.9.0:** 📱 Android app · 🧩 block coding for kids · 🦴 bones · NURBS · 3D wind tunnel · heat test · buckling · FBX export
 
 <img src="docs/screenshot.png" alt="ZBLACK 3D editor with a Taj Mahal model from the library" width="900">
 
