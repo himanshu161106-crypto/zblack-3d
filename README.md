@@ -7,9 +7,9 @@
 
 `Windows` · `Android` · `macOS` · `Linux` · `Offline` · `1,600+ ready items` · `14 languages` · `Physics` · `Free`
 
-[**⬇ Download v0.9.0 (latest)**](../../releases/latest)
+[**⬇ Download v1.0.0 (latest)**](../../releases/latest)
 
-**New in v0.9.0:** 📱 Android app · 🧩 block coding for kids · 🦴 bones · NURBS · 3D wind tunnel · heat test · buckling · FBX export
+**New in v1.0.0:** 🗿 Sculpt Studio · 🐉 dragon rig + Dragon Kit for imported models · 🎌 anime looks (toon, ink lines, Bad Guys style) · 🙂 3D face rig with lip sync · 🖐 5-finger hands · 🔥 fire & burning forest · squash, stretch & smear
 
 <img src="docs/screenshot.png" alt="ZBLACK 3D editor with a Taj Mahal model from the library" width="900">
 
@@ -32,6 +32,34 @@
 <div align="center"><img src="docs/render.png" alt="A brass diya rendered with soft shadows" width="640"><br><sub>Made and rendered inside ZBLACK 3D.</sub></div>
 
 ---
+
+## New in v1.0 — anime & animation
+
+<div align="center"><img src="docs/v1-dragon.jpg" alt="A black-red dragon sculpted, rigged and posed in ZBLACK 3D with the Anime dragon look" width="900"><br><sub>Vice King — sculpted, rigged, animated and rendered with the "Anime dragon" look, all inside ZBLACK 3D.</sub></div>
+
+### 🗿 Sculpt Studio
+- Digital sculpting in 3D: **Draw, Clay, Crease, Smooth, Flatten, Inflate, Pinch, Grab, Snake Hook, Blob, Mask, Paint**.
+- **X symmetry**, **voxel remesh** and *Detail badhao*, pen pressure, undo, auto-save while you sculpt.
+- Start from a sphere, a human or a dragon base; **Clay view** to judge the pure shape; triplanar **scales** and glowing colours with no UVs needed.
+
+<div align="center"><img src="docs/v1-sculpt.jpg" alt="Sculpt Studio panel with brushes next to a dragon base mesh" width="720"></div>
+
+### 🐉 Dragons
+- **Dragon rig** — 45 bones: spine, 4-part neck, head, jaw, blinking eyes, 7-part tail, 4 legs, 2 wings with 4 fingers each.
+- Ready animations: **Saans (idle), Dahaad (roar with anticipation, hold and camera shake), Pankh maarna (flap)**.
+- **Dragon Kit for imported models** — open a GLB/FBX dragon (Meshy, Tripo, Sketchfab…), press *Dragon rig lagao*: the rig fits itself to the model in any facing direction, with sliders for head, wings and tail. *Rang badlo* turns its textures black-red.
+- Procedural dragon with skeleton, walk / roar / fly / lying poses, fire breath that follows the head, burning forest with moving fire lights and embers.
+
+### 🎌 Anime look
+- Look presets: **Anime, Bad Guys (painted brush + hand-drawn lines), Anime dragon, Neon, Ghibli, Cinema, Sunset, Noir, Action**.
+- Toon / cel shading with 3 tones, ink outlines that thicken in shadow, line boil, Kuwahara brush paint, paper texture, rim light, bloom, on-2s.
+
+### 🙂 Characters
+- Sculpted hero character with a real 3D face: **21 blendshapes** (smile, frown, brows, sneer, cheek puff, visemes), eyeballs, eyelids that blink, teeth and tongue.
+- Expressions (happy, angry, sad, surprised, scared, smug), face keys on the timeline, **lip sync from your voice recording**.
+- **Hands with 5 fingers** (fist, point, thumbs-up, grip), squash & stretch per joint, smear frames on fast moves, easing curves for every pose key (ease in/out, overshoot, bounce, anime pop).
+
+<div align="center"><img src="docs/v1-faces.jpg" alt="Eight facial expressions of the sculpted hero character" width="720"></div>
 
 ## Features
 
@@ -144,8 +172,8 @@
 
 ## Get started in 2 minutes
 
-1. Download **`ZBLACK3D-Setup-v0.9.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
-   *(Or take `ZBLACK3D-v0.9.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v0.9.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser. Android: install `ZBLACK3D-v0.9.0-android.apk` — allow "install unknown apps" once.)*
+1. Download **`ZBLACK3D-Setup-v1.0.0.zip`** from [Releases](../../releases/latest), extract it and run the setup.
+   *(Or take `ZBLACK3D-v1.0.0-windows.zip` — portable, no install. macOS and Linux: `ZBLACK3D-v1.0.0-macos.zip` / `-linux.zip`, run the file and the app opens in your browser. Android: install `ZBLACK3D-v1.0.0-android.apk` — allow "install unknown apps" once.)*
 2. If Windows shows SmartScreen: **More info → Run anyway** (the app is not code-signed yet).
 3. ZBLACK 3D opens in its own window and starts the tutorial.
 4. Your work is saved in **`Documents\ZBLACK3D\`**.
@@ -175,6 +203,16 @@ Add a box → **Tools → Hole (ched) part** → place the red cylinder through 
 <details><summary><b>A design you can resize with one number</b></summary>
 
 **Tools → Variables** → add `w = 0.4` → type `=w`, `=w*2`, `=w/3` in size boxes → change `w` later and everything follows.
+</details>
+
+<details><summary><b>Turn a downloaded dragon into an anime dragon</b></summary>
+
+**File → 📦 Ready-made asset import** → pick the `.glb` → in **🐉 Dragon Kit**: *Rang badlo → Black-red*, *🦴 Dragon rig lagao*, set *Muh kis taraf* and the sliders until the blue bones sit inside the head, wings and tail → *Animation: Dahaadna* → *🎨 Anime dragon look* → **Video 🎬**.
+</details>
+
+<details><summary><b>Sculpt a creature</b></summary>
+
+**Generate → 🗿 Sculpt Studio — dragon ka dhaancha** → drag on the model to sculpt (empty space turns the camera) · `[` `]` brush size · Ctrl = opposite · Shift = smooth · *Remesh* when the surface gets stretched · *✔ Save karke bahar*.
 </details>
 
 <details><summary><b>Smash a wall (physics)</b></summary>
@@ -219,13 +257,14 @@ All single-key shortcuts can be changed in **Tools → Keyboard shortcuts**.
 
 - Code-signed installer (no SmartScreen warning)
 - Google Play / iPhone versions
-- Humanoid character rig with ready walk / run cycles
+- Dragon walk and flight cycles, foot IK on uneven ground
+- Spring bones for hair, cloth and tails
 - Live collaboration and a model / plugin marketplace
 - AR: place your model in the room with the phone camera
 
 ## Credits
 
-Built on [three.js](https://threejs.org) (MIT). Physics by [Rapier](https://rapier.rs) (Apache-2.0). Block coding by [Blockly](https://github.com/google/blockly) (Apache-2.0). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included).
+Built on [three.js](https://threejs.org) (MIT). Physics by [Rapier](https://rapier.rs) (Apache-2.0). Block coding by [Blockly](https://github.com/google/blockly) (Apache-2.0). Video with mp4-muxer / webm-muxer (MIT), GIF with gifenc (MIT), zip with JSZip and fflate (MIT). Boolean operations follow the BSP method of csg.js by Evan Wallace (MIT). STEP / IGES import uses occt-import-js and Open CASCADE Technology (LGPL-2.1, licenses included). Text uses the Helvetiker font (© 2004 MAGENTA Ltd., free license included). FBX and glTF import use the three.js loaders (MIT).
 
 ## License
 
